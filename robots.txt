@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://geekalan.github.io/sitemap.xml
+Sitemap: https://geekalan.life/sitemap.xml
